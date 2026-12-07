@@ -3,7 +3,8 @@
     {
       "name": "Stanovi / <=280k / parking",
       "url": "https://www.njuskalo.hr/prodaja-stanova?geo[locationIds]=1253,1251,1259,1261,1262,1263&price[max]=280000&numberOfParkingSpots[min]=1&sort=new",
-      "enabled": true
+      "enabled": true,
+      "price": { "max": 280000 }
     }
   ]
 }
