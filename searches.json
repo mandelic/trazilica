@@ -1,28 +1,8 @@
 {
   "searches": [
     {
-      "name": "Dugo Selo Kuce / <=350k",
-      "url": "https://www.njuskalo.hr/prodaja-kuca/dugo-selo?price[min]=0&price[max]=350000&adsWithImages=1&sort=new",
-      "enabled": true
-    },
-    {
-      "name": "Dugo Selo Stanovi / <=350k",
-      "url": "https://www.njuskalo.hr/prodaja-stanova/dugo-selo?price[min]=0&price[max]=350000&sort=new",
-      "enabled": true
-    },
-    {
-      "name": "Zapresic Kuce / <= 350k",
-      "url": "https://www.njuskalo.hr/prodaja-kuca/zapresic?price[min]=0&price[max]=350000&sort=new",
-      "enabled": true
-    },
-    {
-      "name": "Zapresic Stanovi / <= 350k",
-      "url": "https://www.njuskalo.hr/prodaja-stanova/zapresic?price[min]=0&price[max]=350000",
-      "enabled": true
-    },
-    {
-      "name": "Zagreb Stanovi / S3+ / Jarun / <= 350k",
-      "url": "https://www.njuskalo.hr/prodaja-stanova/tresnjevka-jug?price[min]=0&price[max]=350000&numberOfRooms[min]=three-rooms&numberOfRooms[max]=four-rooms",
+      "name": "Stanovi / <=280k / parking",
+      "url": "https://www.njuskalo.hr/prodaja-stanova?geo[locationIds]=1253,1251,1259,1261,1262,1263&price[max]=280000&numberOfParkingSpots[min]=1&sort=new",
       "enabled": true
     }
   ]
